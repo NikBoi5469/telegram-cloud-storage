@@ -1,7 +1,7 @@
 services:
   - type: web
     name: telegram-cloud-storage
-    runtime: python
+    env: python
     plan: free
     region: oregon
     pythonVersion: 3.10.13
